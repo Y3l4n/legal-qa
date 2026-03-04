@@ -1,0 +1,20 @@
+To start the app, navigate to the main directory. Note: It is preferable to have a GPU to facilitate embeddings
+
+Activate venv
+```
+python -m venv .venv
+cd .venv\Scripts\Activate
+```
+
+Install dependencies
+```
+pip install -r requirements.txt
+```
+
+Import your Gemini API Key (Google AI Studio) and Qdrant URL and API key into config.py
+
+Run the commands in 2 separate cmd windows
+```
+uvicorn src_refactor.app:app --host 0.0.0.0 --port 8002 --reload
+streamlit run src_refactor/chat_interface.py
+```
